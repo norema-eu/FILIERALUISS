@@ -1,0 +1,32 @@
+name: Pubblica su filieraluiss.norema.eu
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      DIR: ${{ secrets.FTP_DIR }}
+    steps:
+      - name: Segreto FTP_DIR mancante
+        if: env.DIR == ''
+        run: echo "::warning::FTP_DIR non impostato. La pagina non viene pubblicata finché i segreti FTP non ci sono."
+      - uses: actions/checkout@v4
+        if: env.DIR != ''
+      - name: Carica via FTP
+        if: env.DIR != ''
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          server-dir: ${{ secrets.FTP_DIR }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            README.md
