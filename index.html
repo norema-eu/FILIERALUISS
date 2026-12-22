@@ -311,6 +311,23 @@ const ENT = {
   "profile": "Dati geospaziali, GIS e prodotti da osservazione della Terra.",
   "tbc": true
  },
+ "rho": {
+  "name": "RHO Technology",
+  "type": "PMI",
+  "kind": "imp",
+  "profile": "Media impresa partner del progetto P2.",
+  "tbc": true,
+  "note": "Ruolo nel P2 da definire. Dimensione da verificare a livello di gruppo."
+ },
+ "sapienza": {
+  "name": "Sapienza – Dipartimento BeSSA (Rieti)",
+  "type": "Organismo di Ricerca",
+  "kind": "odr",
+  "profile": "Sapienza Università di Roma, Dipartimento interdisciplinare di Benessere, Salute e Sostenibilità Ambientale (BeSSA), sede di Rieti. Beneficiario è l’ateneo.",
+  "sede": "Rieti",
+  "tbc": true,
+  "note": "Ruolo nel P2 da definire."
+ },
  "iptsat": {
   "name": "IPTSAT",
   "type": "PMI",
@@ -318,7 +335,7 @@ const ENT = {
   "profile": "Servizi e soluzioni basati su tecnologie satellitari e geospaziali.",
   "web": "iptsat.com",
   "tbc": true,
-  "note": "Ruolo nel progetto P4 e dimensione da confermare."
+  "note": "Partner del progetto P2 (40%). Dimensione da confermare."
  },
  "pilota": {
   "name": "PMI pilota supply chain (da individuare)",
@@ -418,44 +435,49 @@ const P = [
  },
  {
   "n": 2,
-  "title": "Consumer Companion & Immersive",
-  "sub": "Informazioni verificate su origine e qualità per il consumatore ed esperienze immersive",
-  "budget": 700,
-  "green": false,
+  "title": "Earth Observation per l’agricoltura",
+  "sub": "Osservazione della Terra per il monitoraggio delle colture, con pilota sulla filiera olivicola",
+  "budget": 888.03,
+  "green": true,
   "riserva": false,
-  "tag": "Digitale · Industrie creative",
+  "tag": "Digitale · Agrifood",
   "desc": [
-   "Il progetto sviluppa un assistente digitale per il consumatore che presenta in modo comprensibile e verificabile provenienza, caratteristiche e tracciabilità dei prodotti, a partire dai dati della piattaforma di filiera.",
-   "Le informazioni diventano esperienze immersive nel punto vendita e online. La sperimentazione misura comprensione, fiducia e propensione all’acquisto su un campione di utenti."
+   "Il progetto sviluppa servizi di osservazione della Terra per il monitoraggio delle coltivazioni nel Lazio. I dati satellitari, integrati con dati meteorologici e rilievi a terra, alimentano indicatori su stato vegetativo, stress idrico, fasi fenologiche e stime produttive.",
+   "Il pilota riguarda la filiera olivicola, su una rete di produttori e frantoi del Lazio da individuare. Gli indicatori sono messi a disposizione anche degli altri progetti dell’Insieme."
   ],
   "step": [
    "Tecnologie digitali",
-   "Realtà estesa, interfacce conversazionali"
+   "Osservazione della Terra, analisi geospaziale"
   ],
   "ris3": [
-   "Industrie creative digitali",
-   "Contenuti e interfacce immersive per la valorizzazione dei prodotti",
+   "Agrifood",
+   "Servizi geospaziali per l’agricoltura",
    "Traiettoria da indicare (Appendice 4)"
   ],
-  "trl": "Dai prototipi di interfaccia in laboratorio al servizio dimostrato in punti vendita pilota",
-  "del": "Consumer companion multicanale e format immersivo per punto vendita ed e-commerce",
-  "sfr": "Servizio per marchi agroalimentari, consorzi di tutela e insegne della distribuzione",
-  "pilot": "Punti vendita e canali e-commerce dei produttori della filiera pilota",
+  "trl": "Dagli algoritmi validati su dati storici al servizio dimostrato sugli oliveti del pilota con gli utilizzatori",
+  "del": "Indicatori da osservazione della Terra per le colture e servizio di consultazione per gli operatori",
+  "sfr": "Servizi in abbonamento per aziende agricole, reti di produttori, frantoi e consorzi",
+  "pilot": "Rete di produttori e frantoi olivicoli del Lazio (da individuare)",
   "parts": [
    [
-    "ecoh",
-    "Contenuti e consumer companion",
-    300
+    "iptsat",
+    "Dati satellitari, indicatori da osservazione della Terra e servizio per gli operatori",
+    360
    ],
    [
-    "immersive",
-    "Esperienza immersiva in negozio e online",
-    260
+    "rho",
+    "Ruolo da definire",
+    270
+   ],
+   [
+    "sapienza",
+    "Ruolo da definire (ipotesi: validazione con rilievi a terra)",
+    180
    ],
    [
     "luiss",
-    "Consumer research e test con gli utenti",
-    140
+    "Co-design con gli utilizzatori e valutazione degli impatti",
+    78.03
    ]
   ]
  },
@@ -509,49 +531,44 @@ const P = [
  },
  {
   "n": 4,
-  "title": "Earth Observation per acqua e territorio",
-  "sub": "Dati satellitari e modelli di stress idrico e vulnerabilità territoriale",
-  "budget": 900,
-  "green": true,
+  "title": "Consumer Companion & Immersive",
+  "sub": "Informazioni verificate su origine e qualità per il consumatore ed esperienze immersive",
+  "budget": 700,
+  "green": false,
   "riserva": false,
-  "tag": "Digitale · Clean tech",
+  "tag": "Digitale · Industrie creative",
   "desc": [
-   "Il progetto sviluppa prodotti da osservazione della Terra per stimare stress idrico delle colture, vulnerabilità del territorio e rischio di produzione, integrando dati satellitari, meteo e rilievi a terra.",
-   "I prodotti sono pensati per gestori irrigui e consorzi e alimentano gli altri progetti dell’Insieme (AgriWater, Value Chain, Supply Chain) con indicatori comuni."
+   "Il progetto sviluppa un assistente digitale per il consumatore che presenta in modo comprensibile e verificabile provenienza, caratteristiche e tracciabilità dei prodotti, a partire dai dati della piattaforma di filiera.",
+   "Le informazioni diventano esperienze immersive nel punto vendita e online. La sperimentazione misura comprensione, fiducia e propensione all’acquisto su un campione di utenti."
   ],
   "step": [
    "Tecnologie digitali",
-   "Osservazione della Terra, analisi geospaziale"
+   "Realtà estesa, interfacce conversazionali"
   ],
   "ris3": [
-   "Green economy",
-   "Servizi geospaziali per l’agricoltura e il territorio",
+   "Industrie creative digitali",
+   "Contenuti e interfacce immersive per la valorizzazione dei prodotti",
    "Traiettoria da indicare (Appendice 4)"
   ],
-  "trl": "Dagli algoritmi validati su dati storici ai servizi dimostrati su un’area pilota con gli utilizzatori",
-  "del": "Catalogo di indicatori di stress idrico e vulnerabilità, servizio di consultazione per gli operatori",
-  "sfr": "Servizi in abbonamento per consorzi, assicurazioni agricole ed enti territoriali",
-  "pilot": "Distretto irriguo condiviso con il progetto P3",
+  "trl": "Dai prototipi di interfaccia in laboratorio al servizio dimostrato in punti vendita pilota",
+  "del": "Consumer companion multicanale e format immersivo per punto vendita ed e-commerce",
+  "sfr": "Servizio per marchi agroalimentari, consorzi di tutela e insegne della distribuzione",
+  "pilot": "Punti vendita e canali e-commerce dei produttori della filiera pilota",
   "parts": [
    [
-    "spatial",
-    "Prodotti da osservazione della Terra per gli operatori",
-    360
+    "ecoh",
+    "Contenuti e consumer companion",
+    300
    ],
    [
-    "iptsat",
-    "Dati satellitari e modelli di stress idrico",
-    315
-   ],
-   [
-    "roma3",
-    "Validazione scientifica dei modelli",
-    135
+    "immersive",
+    "Esperienza immersiva in negozio e online",
+    260
    ],
    [
     "luiss",
-    "Co-design con consorzi e gestori",
-    90
+    "Consumer research e test con gli utenti",
+    140
    ]
   ]
  },
@@ -813,7 +830,7 @@ function viewInsieme(){
           <li>Status di Organismo di Ricerca di LUISS e di Cyber 4.0 da confermare</li>
           <li>Dot Beyond è l’unica impresa del Gruppo Effort Cube. Se il gruppo è grande impresa: intensità al 40% e, in P7, nessuna PMI (servono almeno il 30%)</li>
           <li>Mandatari: se LUISS non è Mandatario unico, ogni beneficiario può esserlo su un solo progetto (Dot è in quattro progetti)</li>
-          <li>Da individuare: Startup LUISS e PMI pilota della supply chain. Da confermare: ruolo e dimensione di IPTSAT</li>
+          <li>Da individuare: Startup LUISS e PMI pilota della supply chain. Da confermare: dimensione di IPTSAT e RHO Technology, ruolo di RHO Technology e di Sapienza BeSSA nel P2</li>
           <li>NOREMA è fuori dai progetti: decidere se e dove inserirla</li>
           <li>Integrazioni in valutazione: formazione Agri con l’Istituto Agrario, progetto Biogis</li>
           <li>Premio della fideiussione da aggiungere; Coach da dimensionare con LUISS. Domande dal 1° febbraio al 2 marzo 2027</li>
